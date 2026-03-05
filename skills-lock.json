@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "skills": {
+    "fastapi-expert": {
+      "source": "jeffallan/claude-skills",
+      "sourceType": "github",
+      "computedHash": "7e8421112b067bfe61592ad3a71c18d4a2ce7d4f10443b06a5952d166c7b60fe"
+    },
+    "mlops-engineer": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "333c438733aa317c5697acdfd8bcd59ff0acb7bdeca2d68af993758ccf219544"
+    }
+  }
+}
